@@ -42,7 +42,7 @@ public class Renta {
             length = 20)
     private String estado = "Activo";
 
-    // Constructor vacio
+    // Constructor
     public Renta() {
     }
 
